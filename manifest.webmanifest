@@ -1,0 +1,12 @@
+{
+  "name": "AI Workbench — Digital Edition",
+  "short_name": "AI Workbench",
+  "description": "A practical 30-page guide to AI, prompting, research and automation.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d0f",
+  "theme_color": "#0b0d0f",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
