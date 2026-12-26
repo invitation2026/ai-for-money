@@ -349,7 +349,7 @@ function openReaderAfterAnimation() {
     window.scrollTo(0, 0);
     $('#unlockButton').disabled = false;
     isOpening = false;
-    showToast('Access granted', 'AI Workbench · ₹200 listed edition');
+    showToast('Access granted', 'AI Workbench · ₹500 edition');
   }, 2000);
 }
 
